@@ -53,12 +53,12 @@ body:
         - Select all that apply. 
         - If selecting **Other**, specify the browser name in the next field.
       options:
-        - Foundry Electron App
-        - Firefox
-        - Chrome
-        - Safari
-        - Microsoft Edge
-        - Other
+        - label: Foundry Electron App
+        - label: Firefox
+        - label: Chrome
+        - label: Safari
+        - label: Microsoft Edge
+        - label: Other
     validations:
       required: false
   - type: input
