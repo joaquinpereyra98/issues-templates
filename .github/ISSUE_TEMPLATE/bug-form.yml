@@ -1,0 +1,83 @@
+name: "Bug Report"
+description: Create a new ticket for a bug.
+title: "[BUG] - <title>"
+labels: [
+  "bug"
+]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description"
+      description: Please enter an explicit description of your issue
+      placeholder: I need write a better placeholder
+    validations:
+      required: true
+  - type: textarea
+    id: reprod
+    attributes:
+      label: "Reproduction steps"
+      description: Clearly list the steps to reproduce the issue. Include specific details like URLs, inputs, or actions
+      value: |
+        1. Go to '...'
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshots"
+      description: If applicable, add screenshots to help explain your problem.
+      value: |
+        ![DESCRIPTION](LINK.png)
+      render: bash
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs"
+      description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backticks.
+      render: bash
+    validations:
+      required: false
+  - type: checkboxes
+    id: browsers
+    attributes:
+      label: "Browsers"
+      description: |
+        What browsers are you seeing the problem on? 
+        - Select all that apply. 
+        - If selecting **Other**, specify the browser name in the next field.
+      options:
+        - Foundry Electron App
+        - Firefox
+        - Chrome
+        - Safari
+        - Microsoft Edge
+        - Other
+    validations:
+      required: false
+  - type: input
+    id: "other-browser"
+    attributes:
+      label: "Other Browser Name"
+      description: "If you selected 'Other' in the browser dropdown, specify the browser name and version (if known)."
+      placeholder: "e.g., Brave 1.63, Opera GX..."
+    validations: 
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: "OS"
+      description: What is the impacted environment ?
+      multiple: true
+      options:
+        - Windows
+        - Linux
+        - Mac
+    validations:
+      required: false
